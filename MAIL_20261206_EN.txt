@@ -1,0 +1,36 @@
+OpenAI Support reply — 2026-12-06 23:40:05 KST
+Redacted transcription from saved email body; not raw MIME. Entire primary reply retained; duplicate translations and prior quoted thread excluded. Bracketed text marks redactions. Source original retained privately.
+
+Case Number: [case ID redacted]
+
+Hi [customer name redacted],
+
+I received your December 4 supplement for dispute #[case ID redacted], linked to support case #[case ID redacted]. We have not determined that every disputed deduction was accurate. My earlier reply confirmed when your Work sessions reached the five-hour limit. I should have made clear that the records did not establish how each deduction was calculated.
+
+December 1 and 3 Work sessions. Both sessions used GPT-6 Astra with low reasoning effort. On December 1, the five-hour limit took effect at 01:24:48 KST after you resumed the task. On December 3, it took effect at 17:08:02 KST, about 21 minutes after you resumed. Six seconds later, your monitor showed 0% of the five-hour allowance and 84% of the weekly allowance remaining. Your task was unfinished.
+
+The traces and your measurements establish when enforcement occurred and how the displayed balances changed. Support cannot determine how much allowance each task, tool call, or retry consumed. We therefore cannot rule out duplicate attribution, delayed reporting, or a display discrepancy from these records. The readings above 100%, the unknown usage category, and the incomplete-data warning remain unexplained. help.openai.com
+
+November 26 regular Chat and safety interruptions. The Chat continued making successful tool calls after the Event Triggers error. You saw the final reply at 09:28:41 KST while the checkpoint and release were still outstanding. The trace showed no rate-limit rejection for that reply. We have not established why it finalized early or whether it drew from your Work allowance. Your December screenshots describe ordinary Chat as excluded, but we have not verified which policy applied to your account on November 26. An open Chat conversation alone does not establish that Work or Codex was running concurrently. We also have no confirmed cause or reliable workaround for the R05 safety block and the later interruptions you documented.
+
+Earlier incidents. I checked the June Codex usage-limit incident and the November usage correction you cited. The June incident was marked resolved on June 29. The November correction concerned GPT-6.2 Astra and Sol, while your December Work traces identify GPT-6 Astra. I found no account-specific evidence linking either event to these sessions. status.openai.com
+
+Allowance, refund, and other relief. Each request has a separate status:
+
+-
+Disputed allowance and used credits. You reported using your included Plus allowance, with no purchased credits spent. Support cannot manually reset consumed allowance, reissue used credits, or replace a redeemed complimentary reset as compensation for unfinished work. No accounting error has been verified, the accuracy of the individual deductions remains undetermined, and no corrective allowance adjustment has been approved. help.openai.com
+
+-
+Plus subscription refund. Your request remains open. Eligibility is assessed under the subscription refund policy, which allows consideration of a verified billing error or documented service or access failure. No decision has been recorded. I’ll communicate the decision and its basis in this thread. ChatGPT subscription refund policy. help.openai.com
+
+-
+Business disruption and support delay. I’ve recorded both the interruption to your original work and the additional time you spent gathering evidence, restarting, and following up after the November 28 escalation notice. No decision on relief has been recorded for either concern.
+
+Evidence, ownership, and next update. I remain your Support contact. Your supplemental email lists the inventory of 41 earlier exhibits, and five screenshot translations are visible in the case. I cannot yet confirm that all 41 exhibits are accessible or have been reviewed, that a senior dispute reviewer or Engineering has accepted the case, or that the requested records have been preserved. I also do not have a confirmed technical investigation start date or repair date.
+
+You can attach the December 3 recording directly to this email thread. Please start with the edited version. If it’s too large to attach, split it into shorter clips and send them in order, labeled “Part 1 of 3,” “Part 2 of 3,” and so on. Please keep the original recording unchanged. There’s no need to repeat the session or resend the screenshots and logs you’ve already provided.
+
+I recognize that you requested acknowledgment within 24 hours and a substantive update by December 10 KST. December 10 is recorded as your requested date. I do not yet have a confirmed follow-up date. My next written update will identify which exhibits are accessible, whether a reviewer has accepted the technical and preservation requests, and where the refund and relief decisions stand.
+
+Best regards,
+[support representative] | OpenAI Support

@@ -1,0 +1,19 @@
+OpenAI Support reply — 2026-12-10 23:27:48 KST
+Redacted transcription from saved email body; not raw MIME. Entire primary reply retained; duplicate translations and prior quoted thread excluded. Bracketed text marks redactions. Source original retained privately.
+
+Case Number: [case ID redacted]
+
+Hi [customer name redacted],
+
+I’m [support representative], the technical reviewer and owner of case #[case ID redacted], linked to #[case ID redacted]. I recognize the time you’ve spent documenting these interruptions and the impact on your registration work.
+
+Based on the evidence you provided and the records I reviewed, I found no accounting error in the December 3 events I could verify. Your task ran on GPT‑6 Astra with Light reasoning, as you selected. At 07:47:10 UTC, Luna performed an automated safety check that consumed no credits or plan allowance. The task continued on Astra until 08:08:02 UTC, when it reached the five-hour limit. Six seconds later, your recording showed 0% of the five-hour allowance and 84% of the weekly allowance remaining.
+
+The amount of allowance a task uses depends on the model, reasoning setting, and complexity of the work. Even with Light reasoning, a task that processes instructions, conversation history, and tool results across several steps can use more allowance than a short request. Support can confirm when the limit took effect, but cannot calculate the exact allowance an individual task consumed. How Work and Codex usage is measured
+
+My technical review of what stopped the December 3 task and this case is complete. No further escalation is needed for that event.
+
+Your separate Plus subscription refund request remains open, pending an eligibility decision under the applicable refund policy.
+
+Best,
+[support representative] OpenAI Support

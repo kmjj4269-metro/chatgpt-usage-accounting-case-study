@@ -1,0 +1,110 @@
+﻿kst,event_type,ko,en,selected_model_evidence,source
+2026-11-26 03:55:03,observation,Work 잔여 99%→04:01:30 2%,Work balance 99% to 2% by 04:01:30,not established,S01
+2026-11-26 09:28:41,work,일반 Chat 조기 종료; 체크포인트·해제 미완료,Regular Chat finalized with checkpoint/release outstanding,not established,S01
+2026-11-26 10:42:38,email,수신 #1 / initial support,support received #1 / initial support,email itself does not establish model or AI work,CORRESPONDENCE_INDEX.csv #1
+2026-11-26 12:14:39,email,발신 #2 / initial support,customer sent #2 / initial support,email itself does not establish model or AI work,CORRESPONDENCE_INDEX.csv #2
+2026-11-26 12:21:06,email,발신 #3 / initial support,customer sent #3 / initial support,email itself does not establish model or AI work,CORRESPONDENCE_INDEX.csv #3
+2026-11-26 12:46:14,email,수신 #4 / initial support,support received #4 / initial support,email itself does not establish model or AI work,CORRESPONDENCE_INDEX.csv #4
+2026-11-26 13:50:21,email,발신 #5 / initial support,customer sent #5 / initial support,email itself does not establish model or AI work,CORRESPONDENCE_INDEX.csv #5
+2026-11-26 14:31:15,email,수신 #6 / initial support,support received #6 / initial support,email itself does not establish model or AI work,CORRESPONDENCE_INDEX.csv #6
+2026-11-26 16:25:47,email,발신 #7 / initial support,customer sent #7 / initial support,email itself does not establish model or AI work,CORRESPONDENCE_INDEX.csv #7
+2026-11-27 13:29:29,email,발신 #8 / initial support,customer sent #8 / initial support,email itself does not establish model or AI work,CORRESPONDENCE_INDEX.csv #8
+2026-11-27 17:44:03,work,기록 메타데이터 보완규약 작성 기록 (기록시각),"Metadata-rule supplement recorded (record timestamp, not an execution-start time)",not established,S20
+2026-11-27 21:20:24,email,수신 #9 / initial support,support received #9 / initial support,email itself does not establish model or AI work,CORRESPONDENCE_INDEX.csv #9
+2026-11-27 23:55:22,email,발신 #10 / initial support,customer sent #10 / initial support,email itself does not establish model or AI work,CORRESPONDENCE_INDEX.csv #10
+2026-11-28 00:08:07,observation,재접속 93%/13%→00:50:56 9%/0%,Reconnection 93%/13% to 9%/0% by 00:50:56,not established,S01
+2026-11-28 01:17:14,email,발신 #11 / initial support,customer sent #11 / initial support,email itself does not establish model or AI work,CORRESPONDENCE_INDEX.csv #11
+2026-11-28 08:27:49,work,격리 등록기 연구 종료·방간 게시 확인,Isolated registrar research closure and inter-chat posting recorded,not established,S02
+2026-11-28 14:05:57,email,수신 #12 / initial support,support received #12 / initial support,email itself does not establish model or AI work,CORRESPONDENCE_INDEX.csv #12
+2026-11-29 04:35,work,"R05 차단 보고, 원인 미확정",R05 block reported; cause unresolved,not established,S01
+2026-11-29 06:03:09,email,발신 #13 / initial support,customer sent #13 / initial support,email itself does not establish model or AI work,CORRESPONDENCE_INDEX.csv #13
+2026-11-29 15:22:07,work,대출앱 자유턴 14회 교신; 16:25:41 마지막 원장,14-turn loan-app exchange; last ledger 16:25:41,not established,S03
+2026-11-30 21:54:31,work,"격리 상태기계 수정판 17/17 합성시험 통과 기록, 21:55:26 원장 작성",Recorded isolated state-machine v2 synthetic tests 17/17; ledger recorded at 21:55:26; not production validation,not established,S21
+2026-11-30 21:55:57,email,발신 #14 / initial support,customer sent #14 / initial support,email itself does not establish model or AI work,CORRESPONDENCE_INDEX.csv #14
+2026-11-30 22:18,observation,100%/0%→22:24 무료 초기화 100%/100%,100%/0% to free reset 100%/100% at 22:24,not established,S01
+2026-11-30 22:54:41,observation,추가 안전차단 보고; 독립 서버 원인 미확정,Additional safety-block report in prior chronology; server cause not established,not established,S24
+2026-12-01 00:01,observation,83%/97%→01:11:18 81%/97%,83%/97% to 81%/97% by 01:11:18,not established,S01
+2026-12-01 01:13:15.561,work,"등록기 Work 지시; 01:19 중지, 01:20:03 재개","Registrar Work instruction; pause 01:19, resume 01:20:03",GPT-6 Astra Light specified in instruction; actual execution not independently established,S01;S04
+2026-12-01 01:19:05.943,work,격리 등록기 원장에 실제 스냅샷 확인 기록,Isolated registrar ledger records actual snapshot,same instruction; no per-call model ledger,S04
+2026-12-01 01:24:48,observation,한도 적용; 01:26:37 0%/84%,Limit applied; 0%/84% at 01:26:37,not per-task attribution,S01
+2026-12-01 02:07:51,email,발신 #15 / initial support,customer sent #15 / initial support,email itself does not establish model or AI work,CORRESPONDENCE_INDEX.csv #15
+2026-12-03 16:47:04.021,work,등록기 Work 재개 지시; 전후 100%/100%→0%/84%,Registrar Work resume; 100%/100% to 0%/84%,GPT-6 Astra Light selected per support; one free Luna safety check per support,S01;S05
+2026-12-03 17:08:02,observation,지원팀 확인 한도 적용; 17:08:08 UI 0%/84%,Support-reported enforcement; UI 0%/84% at 17:08:08,exact task charge unavailable,S01;S05
+2026-12-04 06:03:12,email,수신 #16 / formal dispute / ISC,support received #16 / formal dispute / ISC,email itself does not establish model or AI work,CORRESPONDENCE_INDEX.csv #16
+2026-12-04 07:52:52,email,발신 #17 / formal dispute / ISC,customer sent #17 / formal dispute / ISC,email itself does not establish model or AI work,CORRESPONDENCE_INDEX.csv #17
+2026-12-04 11:45:41,work,V2.1 등록 6건 차단 보고; 11:48:38 종료,Six V2.1 registration blocks reported through 11:48:38,not established,S01
+2026-12-06 16:38:34,observation,100%/100%→17:01:48 0%/84%,100%/100% to 0%/84% by 17:01:48,not established,S19
+2026-12-06 23:40:05,email,수신 #18 / formal dispute / ISC,support received #18 / formal dispute / ISC,email itself does not establish model or AI work,CORRESPONDENCE_INDEX.csv #18
+2026-12-07 06:27:31,observation,당시 기록 발췌·전사: 100%/84%,"Contemporary reported balance, excerpt/transcription: 100%/84%",not established,S25 U03
+2026-12-07 06:35:26,observation,당시 기록 발췌·전사: 58%/78%,"Contemporary reported balance, excerpt/transcription: 58%/78%",not established,S25 U04
+2026-12-07 07:19:47,observation,당시 기록 발췌·전사: 40%/75%,"Contemporary reported balance, excerpt/transcription: 40%/75%",not established,S25 U05
+2026-12-07 07:24:42,observation,당시 기록 발췌·전사: 7%/70%,"Contemporary reported balance, excerpt/transcription: 7%/70%",not established,S25 U06
+2026-12-07 07:41:36,observation,당시 기록 발췌·전사: 0%/68%,"Contemporary reported balance, excerpt/transcription: 0%/68%",not established,S25 U07
+2026-12-07 07:51:44,email,발신 #19 / formal dispute / ISC,customer sent #19 / formal dispute / ISC / Dec03_Part_01_of_17.mp4,email itself does not establish model or AI work,CORRESPONDENCE_INDEX.csv #19
+2026-12-07 07:52:28,email,발신 #20 / formal dispute / ISC,customer sent #20 / formal dispute / ISC / Dec03_Part_02_of_17.mp4,email itself does not establish model or AI work,CORRESPONDENCE_INDEX.csv #20
+2026-12-07 07:53:18,email,발신 #21 / formal dispute / ISC,customer sent #21 / formal dispute / ISC / Dec03_Part_03_of_17.mp4,email itself does not establish model or AI work,CORRESPONDENCE_INDEX.csv #21
+2026-12-07 07:53:58,email,발신 #22 / formal dispute / ISC,customer sent #22 / formal dispute / ISC / Dec03_Part_04_of_17.mp4,email itself does not establish model or AI work,CORRESPONDENCE_INDEX.csv #22
+2026-12-07 07:54:39,email,발신 #23 / formal dispute / ISC,customer sent #23 / formal dispute / ISC / Dec03_Part_05_of_17.mp4,email itself does not establish model or AI work,CORRESPONDENCE_INDEX.csv #23
+2026-12-07 07:55:15,email,발신 #24 / formal dispute / ISC,customer sent #24 / formal dispute / ISC / Dec03_Part_06_of_17.mp4,email itself does not establish model or AI work,CORRESPONDENCE_INDEX.csv #24
+2026-12-07 07:55:50,email,발신 #25 / formal dispute / ISC,customer sent #25 / formal dispute / ISC / Dec03_Part_07_of_17.mp4,email itself does not establish model or AI work,CORRESPONDENCE_INDEX.csv #25
+2026-12-07 07:56:26,email,발신 #26 / formal dispute / ISC,customer sent #26 / formal dispute / ISC / Dec03_Part_08_of_17.mp4,email itself does not establish model or AI work,CORRESPONDENCE_INDEX.csv #26
+2026-12-07 07:57:04,email,발신 #27 / formal dispute / ISC,customer sent #27 / formal dispute / ISC / Dec03_Part_09_of_17.mp4,email itself does not establish model or AI work,CORRESPONDENCE_INDEX.csv #27
+2026-12-07 07:57:42,email,발신 #28 / formal dispute / ISC,customer sent #28 / formal dispute / ISC / Dec03_Part_10_of_17.mp4,email itself does not establish model or AI work,CORRESPONDENCE_INDEX.csv #28
+2026-12-07 07:58:24,email,발신 #29 / formal dispute / ISC,customer sent #29 / formal dispute / ISC / Dec03_Part_11_of_17.mp4,email itself does not establish model or AI work,CORRESPONDENCE_INDEX.csv #29
+2026-12-07 07:59:02,email,발신 #30 / formal dispute / ISC,customer sent #30 / formal dispute / ISC / Dec03_Part_12_of_17.mp4,email itself does not establish model or AI work,CORRESPONDENCE_INDEX.csv #30
+2026-12-07 07:59:39,email,발신 #31 / formal dispute / ISC,customer sent #31 / formal dispute / ISC / Dec03_Part_13_of_17.mp4,email itself does not establish model or AI work,CORRESPONDENCE_INDEX.csv #31
+2026-12-07 08:00:20,email,발신 #32 / formal dispute / ISC,customer sent #32 / formal dispute / ISC / Dec03_Part_14_of_17.mp4,email itself does not establish model or AI work,CORRESPONDENCE_INDEX.csv #32
+2026-12-07 08:00:59,email,발신 #33 / formal dispute / ISC,customer sent #33 / formal dispute / ISC / Dec03_Part_15_of_17.mp4,email itself does not establish model or AI work,CORRESPONDENCE_INDEX.csv #33
+2026-12-07 08:01:41,email,발신 #34 / formal dispute / ISC,customer sent #34 / formal dispute / ISC / Dec03_Part_16_of_17.mp4,email itself does not establish model or AI work,CORRESPONDENCE_INDEX.csv #34
+2026-12-07 08:02:23,email,발신 #35 / formal dispute / ISC,customer sent #35 / formal dispute / ISC / Dec03_Part_17_of_17.mp4,email itself does not establish model or AI work,CORRESPONDENCE_INDEX.csv #35
+2026-12-07 11:29:55,observation,당시 기록 발췌·전사: 100%/68%,"Contemporary reported balance, excerpt/transcription: 100%/68%",not established,S25 U08
+2026-12-07 11:50:18,observation,당시 기록 발췌·전사: 78%/65%,"Contemporary reported balance, excerpt/transcription: 78%/65%",not established,S25 U09
+2026-12-07 11:53:39,observation,당시 기록 발췌·전사: 56%/61%,"Contemporary reported balance, excerpt/transcription: 56%/61%",not established,S25 U10
+2026-12-07 12:00:46,observation,당시 기록 발췌·전사: 42%/59%,"Contemporary reported balance, excerpt/transcription: 42%/59%",not established,S25 U11
+2026-12-07 12:09:59,observation,당시 기록 발췌·전사: 0%/52%,"Contemporary reported balance, excerpt/transcription: 0%/52%",not established,S25 U12
+2026-12-07 17:02,observation,당시 기록 발췌·전사: 30%/41%,"Contemporary reported balance, excerpt/transcription: 30%/41%",not established,S25 U13
+2026-12-07 17:12:39.950,work,등록기 성능 독립 읽기 검증 종료,Registrar performance read-only review completed,not established,S06
+2026-12-07 17:28,observation,당시 기록 발췌·전사: 11%/38%,"Contemporary reported balance, excerpt/transcription: 11%/38%",not established,S25 U14
+2026-12-07 17:39:13,email,발신 #36 / formal dispute / ISC,customer sent #36 / formal dispute / ISC,email itself does not establish model or AI work,CORRESPONDENCE_INDEX.csv #36
+2026-12-07 21:35:55,observation,당시 기록 발췌·전사: weekly 36%; five-hour not stated in excerpt,"Contemporary reported balance, excerpt/transcription: weekly 36%; five-hour not stated in excerpt",not established,S25 U15
+2026-12-08 05:14:02,observation,100%/23%→05:29:48 7%/9%,100%/23% to 7%/9% by 05:29:48,not established,S19
+2026-12-08 12:30:16,work,"신기능 인계 게시, 12:31:26 수신 확인 기록",Feature handoff posted; receipt recorded at 12:31:26,not established,S07
+2026-12-09 23:52:54,email,수신 #37 / formal dispute / ISC,support received #37 / formal dispute / ISC,email itself does not establish model or AI work,CORRESPONDENCE_INDEX.csv #37
+2026-12-10,external correspondence,SBS·TechRadar 기존 제보 발송 기록 (날짜만; 열람 미확인),Prior stored status records sends to SBS and TechRadar (date only; recipient review unconfirmed),not established,S22
+2026-12-10,external submission,국민신문고 공정위 민원 및 econsumer.gov 신고 기록 (날짜만; 처리결과 미확인),Prior stored status records Korean competition-authority petition and econsumer.gov report (date only; outcome unconfirmed),not established,S22
+2026-12-10 04:34:52,observation,100%/7% 잔여 관측,100%/7% balance observed,not established,S19
+2026-12-10 06:11:51,email,발신 #38 / formal dispute / ISC,customer sent #38 / formal dispute / ISC,email itself does not establish model or AI work,CORRESPONDENCE_INDEX.csv #38
+2026-12-10 13:22:42,work,전자상거래 게시 실증 기록,E-commerce posting test recorded,not established,S08
+2026-12-10 13:41:42.310,work,블로그 게시 확인 기록,Blog posting confirmation recorded,not established,S09
+2026-12-10 23:27:48,email,수신 #39 / formal dispute / ISC,support received #39 / formal dispute / ISC,email itself does not establish model or AI work,CORRESPONDENCE_INDEX.csv #39
+2026-12-13 17:35:07.342,work,공통 운영규칙 V1.6 개정 기록,Operating-rule V1.6 revision recorded,not established,S10
+2026-12-14 12:01:19,work,외부사례 블로그 분석 기록; 부분 독해,External benchmark blog analysis recorded; partial read,not established,S11
+2026-12-15 14:37:14,email,수신 #40 / initial support,support received #40 / initial support,email itself does not establish model or AI work,CORRESPONDENCE_INDEX.csv #40
+2026-12-15 14:52:27,work,Dot 자료 독해 지시 게시,Dot source-reading instruction posted,not established,S12
+2026-12-15 15:18:10,work,Dot 방간 회신 실증 게시,Dot inter-chat reply test posted,not established,S12
+2026-12-15 15:29:58,work,Dot 3단계 작업방 합성 시험; 15:30:02 결과,Dot stage 3 synthetic test; result 15:30:02,later UI GPT-6.3 Astra Light; backend unknown,S12
+2026-12-15 15:30:29,work,Dot 4단계 작업방 시험; 15:30:52 HOLD,Dot stage 4 test; HOLD at 15:30:52,later UI GPT-6.3 Astra Light; backend unknown,S12
+2026-12-15 15:41:07,model observation,3단계 화면 GPT-6.3 Astra Light 기록; 15:41:25 4단계 동일,Stage 3 UI GPT-6.3 Astra Light recorded; stage 4 same at 15:41:25,UI label recorded in contemporary log; not server model,S12
+2026-12-15 15:46:27,work,4단계 도구 재점검; 15:47:47~15:48:00 추가 HOLD,Stage 4 tool recheck; further HOLD 15:47:47–15:48:00,not established,S12
+2026-12-15 21:48:08,email,발신 #41 / initial support,customer sent #41 / initial support,email itself does not establish model or AI work,CORRESPONDENCE_INDEX.csv #41
+2026-12-15 21:48:30,email,발신 #42 / formal dispute / ISC,customer sent #42 / formal dispute / ISC,email itself does not establish model or AI work,CORRESPONDENCE_INDEX.csv #42
+2026-12-15 21:48:33,email,발신 #43 / data access,customer sent #43 / data access,email itself does not establish model or AI work,CORRESPONDENCE_INDEX.csv #43
+2026-12-15 21:48:35,external correspondence,SBS 추가 발송 SENT 기록; 열람 미확인,Additional SBS SENT record; recipient review unconfirmed,not established,S22
+2026-12-15 21:48:36,external correspondence,TechRadar 추가 발송 SENT 기록; 열람 미확인,Additional TechRadar SENT record; recipient review unconfirmed,not established,S22
+2026-12-15 21:49:27,email,수신 #44 / formal dispute / ISC,support received #44 / formal dispute / ISC,email itself does not establish model or AI work,CORRESPONDENCE_INDEX.csv #44
+2026-12-15 23:31:17,external submission,국민신문고 추가 민원 접수 메일 기록; 병합 미확인,Additional petition acknowledgement email recorded; consolidation unconfirmed,not established,S22
+2026-12-16 06:00:05,work,"외부 원문 저장·대조, 06:00:25 발신",External source saved and checked; sent at 06:00:25,not established,S13
+2026-12-17 11:59:14,email,수신 #45 / data access,support received #45 / data access,email itself does not establish model or AI work,CORRESPONDENCE_INDEX.csv #45
+2026-12-18 14:07:27,email,수신 #46 / initial support,support received #46 / initial support,email itself does not establish model or AI work,CORRESPONDENCE_INDEX.csv #46
+2026-12-18 20:22:12,work,모바일 연결 진단; 20:26:05 복구 확인,Mobile connection diagnosis; recovery verified at 20:26:05,not established,S14
+2026-12-19 05:37:26,work,메일 모니터링 설정 완료 응답 기록; 실제 예약·첫 실행 미검증,Agent reported mail-monitor setup; actual schedule/first execution unverified,not established,S22;S24
+2026-12-19 05:41:07,observation,이용자 직전 보고 83%/88%; 당시 UI 64%/85%; 단일 작업 귀속 미확정,Owner-reported prior display 83%/88%; recorded UI 64%/85%; no single-task attribution,not established,S24
+2026-12-19 06:52:24.230,observation,64%/85% 화면 저장 기록; 원본 독립 시계 없음,64%/85% capture recorded; no independent clock in original,not established,S24
+2026-12-19 07:25:56.691,observation,병행 작업 62%/85%→07:35:15.376 38%/81%,Concurrent work 62%/85% to 38%/81% by 07:35:15.376,not established,S16;S17
+2026-12-19 08:09,observation,사용자 화면 1%/76%; 후임 중지 후 단독 작업 지시,User screenshot 1%/76%; solo work after successor stop,not established,S15
+2026-12-19 08:33:13.915,observation,단독 자료 제작 종료 기록 1%/76% (UIA),Solo evidence preparation checkpoint 1%/76% (UIA),not established,S15
+2026-12-19 08:43:14.441,observation,"재개 후 화면 1%/76%; PrintWindow, 시계 미포함",Resumed work screenshot 1%/76%; PrintWindow without clock,not established,S18
+2026-12-19 09:03:51.174,observation,"재개 전 1%/76%, 0크레딧","Before restart: 1%/76%, zero credits",not established,S23
+2026-12-19 09:04:25.934,work,기존 방 읽기전용 검증 재개 지시 1회,One restart instruction to an existing chat for read-only verification,"Work; selected GPT-6.2 Sol High via UIA, actual execution not established",S23
+2026-12-19 09:04:46.006,observation,09:14까지 한도 도달 안내 및 일시중지 관측; 화면 Instant,Limit notice until 09:14 and paused observed; UI Instant,UI Instant after limit; not a confirmed execution model,S23
+2026-12-19 09:04:47.026,observation,잔여 0%/75%; 발신 후 21.092초 관측,"Balance 0%/75%; observed 21.092 s after dispatch, not exact charge",not established,S23

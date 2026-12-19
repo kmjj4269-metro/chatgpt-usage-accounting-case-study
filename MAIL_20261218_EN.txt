@@ -1,0 +1,52 @@
+OpenAI Support reply — 2026-12-18 14:07:27 KST
+Redacted transcription from saved email body; not raw MIME. Entire primary reply retained; duplicate translations and prior quoted thread excluded. Bracketed text marks redactions. Source original retained privately.
+
+Case Number: [case ID redacted]
+
+Hello,
+
+Thank you for getting back to OpenAI Support.
+
+We sincerely apologize for the continued inconvenience and appreciate the extensive documentation, usage measurements, execution logs, and screenshots you have provided.
+
+We understand that your primary concern is not the existence of usage limits, but the accuracy of your usage consumption and the ability to determine which specific activities contributed to the reported deductions.
+
+While our available support tools allow us to review certain account-level usage information, we are unable to provide a granular breakdown identifying exactly how much usage was consumed by each individual request, task, tool call, or subagent.
+
+Please note that usage consumption may vary depending on several factors, including:
+
+- The selected model and reasoning effort.
+
+- The complexity and length of the requested task.
+
+- The amount of conversation context being processed.
+
+- Tool calls, background processing, and subagent activities.
+
+- Computational resources consumed before a task is completed or interrupted.
+
+Additionally, the five-hour and weekly usage limits represent usage allowance windows rather than guaranteed execution durations.
+
+You can review available usage information through ChatGPT → Settings → Usage, where you can monitor your remaining allowance, reset times, and available usage analytics.
+
+For further information, please refer to our Help Center article:
+
+[ChatGPT and Codex shared usage limits]([tracking link removed])
+
+However, we acknowledge that these general usage factors and available analytics do not independently establish the accuracy of the specific historical deductions you have disputed. Similarly, the message count attributed to a particular model does not necessarily establish the amount deducted from your usage allowance.
+
+We also acknowledge your outstanding concerns regarding premature task completion, tool safety-check blocks, record preservation, and compensation. At this stage, we cannot confirm a specific technical cause or corrective adjustment.
+
+We respect your instructions not to cancel your subscription, change your plan, purchase additional credits, or use your existing reset entitlements.
+
+We understand the importance of greater transparency and predictability in usage consumption, particularly when relying on ChatGPT for professional tasks.
+
+We sincerely apologize for the limitations of the information we can provide and appreciate your continued patience and understanding.
+
+If you have any further questions or concerns, please don't hesitate to reach out.
+
+Best regards,
+
+[support representative]
+
+OpenAI Support
