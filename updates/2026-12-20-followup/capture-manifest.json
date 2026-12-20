@@ -1,0 +1,159 @@
+[
+  {
+    "public_file": "senior-chat.jpg",
+    "source_basename": "OWNER_01_senior_chat_19_2231_2232.webp",
+    "original_sha256": "e897476d88e3c3635b4d73d4ee9751c119c1f453fba68f61de749e28cc1c7ef2",
+    "crop": [
+      332,
+      690,
+      1045,
+      929
+    ],
+    "masked_rectangles_within_crop": [
+      [
+        0,
+        40,
+        713,
+        87
+      ]
+    ],
+    "public_sha256": "56225b1f288f131a75557268b6afaba46f77e8555aebdbff28c47e6ba196df7d"
+  },
+  {
+    "public_file": "other-chat-lock.jpg",
+    "source_basename": "OWNER_02_trial_chat_19_2238_2243_20_1559.webp",
+    "original_sha256": "7d4b75020991b9559575ece76c600054bc61aca87a7c630c234e062d507cb13d",
+    "crop": [
+      370,
+      347,
+      1020,
+      545
+    ],
+    "masked_rectangles_within_crop": [
+      [
+        0,
+        34,
+        239,
+        53
+      ],
+      [
+        0,
+        140,
+        650,
+        160
+      ]
+    ],
+    "public_sha256": "e37871e928a64bf7063178d6d0eeadde8802e29469d2a329a465d72cee402b3c"
+  },
+  {
+    "public_file": "other-chat-restoration.jpg",
+    "source_basename": "OWNER_02_trial_chat_19_2238_2243_20_1559.webp",
+    "original_sha256": "7d4b75020991b9559575ece76c600054bc61aca87a7c630c234e062d507cb13d",
+    "crop": [
+      370,
+      902,
+      1020,
+      1157
+    ],
+    "masked_rectangles_within_crop": [
+      [
+        0,
+        7,
+        240,
+        28
+      ]
+    ],
+    "public_sha256": "920067d6df860f2dd89edfd5e579e6139c50388215b9c013bccaa409f9bdd13f"
+  },
+  {
+    "public_file": "mobile-2117.jpg",
+    "source_basename": "OWNER_06_mobile_2117.webp",
+    "original_sha256": "8a0b25b7da421ca41940a455845869199cc2def18083f447632e1f4fc8f3b2b5",
+    "crop": [
+      0,
+      0,
+      716,
+      632
+    ],
+    "masked_rectangles_within_crop": [],
+    "public_sha256": "4965a509a0002fafe9f4324f973228edccc01978d69797e5ee0fe213f3c9a682"
+  },
+  {
+    "public_file": "owner-analytics-original.jpg",
+    "source_basename": "OWNER_04_usage_analytics.webp",
+    "original_sha256": "90286ed7db183b0aeb02bb236bac93096505cda88119bd802d155242e28bec80",
+    "crop": [
+      350,
+      775,
+      945,
+      1080
+    ],
+    "masked_rectangles_within_crop": [],
+    "public_sha256": "7ef91a442f2162c9f495db1d437bf77240fc5ec02b156f66c64c90743c19fd99"
+  },
+  {
+    "public_file": "analytics-213343.jpg",
+    "source_basename": "20261220213343_plan_detail_By_model_0.jpg",
+    "original_sha256": "3d2b312e122fdd1d64faf236defaf725f2955a74ed4fea18e4d54dce65a0ecef",
+    "crop": [
+      430,
+      377,
+      1250,
+      825
+    ],
+    "masked_rectangles_within_crop": [],
+    "public_sha256": "1159482d8d04862f8cb6e2090c49faab39443fdc2456ad5163a732e9704f4b28"
+  },
+  {
+    "public_file": "analytics-213344.jpg",
+    "source_basename": "20261220213344_plan_detail_By_model_2.jpg",
+    "original_sha256": "1bfc87336a24bf401cba668f38968231aea122b1135886b30b68f870a0095fc7",
+    "crop": [
+      430,
+      305,
+      1250,
+      737
+    ],
+    "masked_rectangles_within_crop": [],
+    "public_sha256": "e8c87a35d3d29bbba462b99175b1aeaf180534995b2a82af0765b36c60fee2d2"
+  },
+  {
+    "public_file": "audit-before-212924.jpg",
+    "source_basename": "20261220212924_overview.jpg",
+    "original_sha256": "1e440c64862546a2b4f66afa16dad59ded9562b43670677c67155254e65442c3",
+    "crop": [
+      450,
+      365,
+      1245,
+      700
+    ],
+    "masked_rectangles_within_crop": [],
+    "public_sha256": "786c2363dbd417a07c16e47a1d2ad790e219f4112179d0979681c21580f24c12"
+  },
+  {
+    "public_file": "audit-after-213835.jpg",
+    "source_basename": "20261220213835_overview_final.jpg",
+    "original_sha256": "479001c569b190ae49947c250809605d3ab7b0fdf580455676e4247638b088c5",
+    "crop": [
+      450,
+      365,
+      1245,
+      700
+    ],
+    "masked_rectangles_within_crop": [],
+    "public_sha256": "4d512e1aedb0b19409c75ca859b38427ad0e02d21613dedcfbeccbfbbdbca915"
+  },
+  {
+    "public_file": "analytics-tool-activity.jpg",
+    "source_basename": "20261220213816_tool_activity_30d.jpg",
+    "original_sha256": "de793e079fbc328ca3c82faa3553621da9acfef3799f8e353872e2185a793d39",
+    "crop": [
+      440,
+      460,
+      1250,
+      915
+    ],
+    "masked_rectangles_within_crop": [],
+    "public_sha256": "f9117f21d12487aa974f81be265f2830414aee10210539b301622d15054ab3fe"
+  }
+]
