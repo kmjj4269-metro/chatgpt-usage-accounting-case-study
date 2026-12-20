@@ -1,0 +1,54 @@
+{
+  "timezone": "Asia/Seoul",
+  "method": "Unresized privacy-preserving rectangular crop; timestamps from capture log/filename; hashes not independent time attestation",
+  "files": [
+    {
+      "file": "20261219_223214_usage.png",
+      "crop": [
+        365,
+        495,
+        580,
+        158
+      ],
+      "sourceSha256": "1E9249A66243117D64E6DDCAD2DB1ADE86EDD2568B765B26A0773CA85FFA5F4E",
+      "sha256": "B2B33D1A74F9364352E3A48318C8E02FD234BEA11AF13A33F661991A594ACB14",
+      "bytes": 6268
+    },
+    {
+      "file": "20261220_160425_usage.png",
+      "crop": [
+        1825,
+        489,
+        580,
+        164
+      ],
+      "sourceSha256": "971AE8413530303FF01E0D52690732C5FD6BA457B0CBE3DC1D926D4140E7C786",
+      "sha256": "277F0F5CCB67E7CAF8F5E04A9A39688B8BB3DDB806A1CB404610714DB0DC76C4",
+      "bytes": 6306
+    },
+    {
+      "file": "20261220_161040_usage.png",
+      "crop": [
+        365,
+        478,
+        580,
+        160
+      ],
+      "sourceSha256": "BAA7FC7B225FD6314BA69872F9A992B1EC23B9C3FFD54C4A14DEB4AF75A64366",
+      "sha256": "A9DF81514F6954105D5AC5589780A5B5601B6430FC003ADD4324BA7F468285B7",
+      "bytes": 7102
+    },
+    {
+      "file": "20261220_161213_reset_history.png",
+      "crop": [
+        365,
+        670,
+        580,
+        242
+      ],
+      "sourceSha256": "38732D6942B5A70BEDDBAE438B7896F639BCE5C8A37A92FAF801AE7C2CD78A73",
+      "sha256": "ABFA55F15B93FBC4D7D469E524050D2E276F2195F6B41F21D69D182CE7835E11",
+      "bytes": 7032
+    }
+  ]
+}
