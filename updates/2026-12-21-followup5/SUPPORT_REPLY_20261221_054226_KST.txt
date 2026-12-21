@@ -1,0 +1,33 @@
+Received (KST): 2026-12-21 05:42:26
+Source: support@openai.com, subject Re: New Case
+Plain-text body; case number only redacted. No headers, routing IDs or personal contact details included. Korean translation and English original as supplied by Support.
+
+Case Number: [redacted]
+
+안녕하세요,
+
+보내주신 스크린샷에는 주간 ChatGPT 및 Codex 사용량 한도가 12월 19일 KST 22:32:14에 56% 남음에서 12월 20일 KST 16:04:25에 100%로 바뀐 것으로 표시됩니다. 주간 새로고침까지 남은 시간 표시는 5일 15시간에서 6일 23시간으로 바뀌었습니다. KST 16:10:40까지는 5시간 한도가 97%에서 91%로, 주간 한도는 100%에서 99%로 줄어들었습니다. 100%로 돌아간 사실만으로는 한도가 어떻게 계산되었는지에 대한 질문이 해결되지는 않습니다.
+
+해당 시점들 사이에 저장된 초기화 기록은 확인되지 않았습니다. 저장된 초기화 기록은 사용 기간이 변경될 수 있는 모든 방식을 보여주지는 않습니다. 예를 들어, 새 주간 기간이 시작되기 전에 표시되는 시간은 추정치일 수 있습니다. 또한 12월 20일 KST 08:27에 새로운 월간 Plus 결제 기간이 시작된 것도 확인했습니다. 그 결제 날짜가 주간 사용량 새로고침을 정하는 것은 아니며, 결제 기록만으로 표시가 왜 변경되었는지는 알 수 없습니다.
+
+이후 계정 확인에서는 두 기간 모두에서 남은 사용량이 있는 것으로 나타났습니다. 그러나 이전 기간의 정확한 시작 또는 종료 시각, 무엇이 표시를 변경했는지, 또는 97%에서 91% 및 100%에서 99%로 감소하는 데 어떤 활동이 반영되었는지는 확인되지 않았습니다. 또한 보고된 작업이 왜 조기에 종료되었는지 또는 도구가 왜 차단되었는지도 아직 확인하지 못했습니다. 현재 보유한 정보로는 이러한 문제에 대한 확인된 우회 방법이 없습니다. 문제를 재현하기 위해 증거를 다시 보내거나 추가 사용량을 사용할 필요는 없습니다.
+
+부분적인 Plus 구독 환불 요청은 사용량 한도와는 별도의 사안이며, 현재 열려 있습니다. 그 결과는 아직 결정되지 않았습니다. 관련 기록이 보존되었는지, 합의 회의 날짜가 정해졌는지, 또는 다음 서면 업데이트 날짜가 정해졌는지는 확인할 수 없습니다. 이 확인 과정에서 귀하의 구독을 취소하거나 변경하지 않았고, 크레딧을 구매하지 않았으며, 초기화를 사용하지도 않았습니다.
+
+감사합니다,
+OpenAI Support
+
+(Original):
+
+Hello,
+
+The screenshots you sent show that your weekly ChatGPT and Codex allowance went from 56% remaining at 22:32:14 KST on December 19 to 100% at 16:04:25 KST on December 20. The displayed time until the weekly refresh went from 5 days 15 hours to 6 days 23 hours. By 16:10:40 KST, the five-hour allowance had gone from 97% to 91%, and the weekly allowance from 100% to 99%. The return to 100% doesn’t resolve your question about how the allowance was counted.
+
+We found no recorded use of a saved reset between those readings. Saved-reset history doesn’t show every way a usage window can change. For example, the time shown before a new weekly window starts can be an estimate. We also confirmed that a new monthly Plus billing period began at 08:27 KST on December 20. That billing date does not set the weekly usage refresh, and the payment record does not establish why the display changed.
+
+The later account check showed remaining allowance in both windows. It doesn’t establish the earlier windows’ exact start or end times, what changed the display, or which activity counted toward the drop from 97% to 91% and 100% to 99%. We also haven’t verified why the reported tasks ended early or why the tools were blocked. There is no confirmed workaround for those issues in the information we have. You don’t need to resend your evidence or use more allowance to reproduce the issue.
+
+Your request for a partial Plus subscription refund is separate from the allowance question and remains open. We haven’t determined its outcome. We can’t confirm that the underlying records have been preserved, a date for a settlement conference, or a date for the next written update. We did not cancel or change your subscription, purchase credits, or use a reset in these checks.
+
+Best,
+OpenAI Support
